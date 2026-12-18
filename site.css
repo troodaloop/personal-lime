@@ -1,0 +1,12 @@
+body{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+.year{position:fixed;top:30px;left:34px;font:500 22px "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:4px;color:rgba(255,255,255,.6)}
+.kl-nav{position:absolute;right:23px;top:20px;z-index:3;text-align:right;font:15px "Helvetica Neue",Helvetica,Arial,sans-serif}
+.kl-nav summary{display:grid;place-content:center;gap:5px;width:44px;height:44px;cursor:pointer;list-style:none;margin-left:auto}
+.kl-nav summary::-webkit-details-marker{display:none}
+.kl-nav summary:before,.kl-nav summary:after{content:"";width:22px;height:2px;background:#ffffffcb}
+.kl-nav[open] summary:before{transform:translateY(3.5px) rotate(45deg)}
+.kl-nav[open] summary:after{transform:translateY(-3.5px) rotate(-45deg)}
+.kl-nav a{display:block;color:#18374c;text-decoration:none;padding:12px;letter-spacing:.04em}
+.kl-nav a:hover{text-decoration:underline}
+.kl-nav :focus-visible{outline:2px solid #18374c}
+@media(max-width:550px){.year{left:22px;top:22px}.kl-nav{right:11px;top:12px}}
